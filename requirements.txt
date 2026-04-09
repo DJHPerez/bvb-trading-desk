@@ -1,0 +1,16 @@
+# Core data stack
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+
+# Charting — matplotlib for exploration, plotly for the interactive web version
+matplotlib>=3.8.0
+plotly>=5.20.0
+
+# Statistical work (correlation, regression, lag analysis)
+scipy>=1.12.0
+statsmodels>=0.14.0
+
+# Jupyter for exploratory notebooks (optional but recommended)
+jupyter>=1.0.0
+ipykernel>=6.29.0
